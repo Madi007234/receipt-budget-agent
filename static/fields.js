@@ -3,9 +3,10 @@ const number=(key,label)=>({key,label,type:'number'})
 const lines=(key,label)=>({key,label,type:'lines'})
 const structured=(key,label)=>({key,label,type:'rows'})
 export const fields={
- receipts:[number('threshold','Alert threshold (%)'),structured('entries','Expense records (JSON)')]
+ receipts:[number('threshold','Alert threshold (%)'),structured('entries','Expense records (JSON)'),{key:'budgets',label:'Optional category caps in KZT (JSON object)',type:'rows',optional:true}]
 }
 export function decode(spec,value){
+ if(spec.optional&&!value.trim())return undefined
  if(spec.type==='number'){if(!value.trim())throw Error(spec.label+' is required.');return Number(value)}
  if(spec.type==='lines')return value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean)
  if(spec.type==='rows'){try{return JSON.parse(value)}catch{throw Error(spec.label+': invalid JSON.')}}

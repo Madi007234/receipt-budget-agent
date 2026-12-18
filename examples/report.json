@@ -2,24 +2,63 @@
   "headline": "Spending by category",
   "metrics": {
     "Current KZT": 17300,
-    "Alerts": 1
+    "Alerts": 1,
+    "Categories capped": 4,
+    "Over budget": 1
   },
   "findings": [
     {
       "title": "Electricity",
-      "detail": "7600 KZT · +28.81% vs prior",
-      "status": "review"
+      "detail": "7600 KZT · +28.81% vs prior · cap 7000 KZT · 600 KZT over budget",
+      "status": "review",
+      "spendKzt": 7600,
+      "changePct": 28.81,
+      "changeAlert": true,
+      "budget": {
+        "limitKzt": 7000,
+        "remainingKzt": -600,
+        "state": "over"
+      }
     },
     {
       "title": "Internet",
-      "detail": "5500 KZT · +0% vs prior",
-      "status": "recorded"
+      "detail": "5500 KZT · +0% vs prior · cap 5500 KZT · 0 KZT remaining",
+      "status": "recorded",
+      "spendKzt": 5500,
+      "changePct": 0,
+      "changeAlert": false,
+      "budget": {
+        "limitKzt": 5500,
+        "remainingKzt": 0,
+        "state": "at limit"
+      }
     },
     {
       "title": "Transport",
-      "detail": "4200 KZT · no comparable baseline",
-      "status": "recorded"
+      "detail": "4200 KZT · no comparable baseline · cap 5000 KZT · 800 KZT remaining",
+      "status": "recorded",
+      "spendKzt": 4200,
+      "changePct": null,
+      "changeAlert": false,
+      "budget": {
+        "limitKzt": 5000,
+        "remainingKzt": 800,
+        "state": "within"
+      }
+    },
+    {
+      "title": "Groceries",
+      "detail": "0 KZT · no comparable baseline · cap 10000 KZT · 10000 KZT remaining",
+      "status": "recorded",
+      "spendKzt": 0,
+      "changePct": null,
+      "changeAlert": false,
+      "budget": {
+        "limitKzt": 10000,
+        "remainingKzt": 10000,
+        "state": "within"
+      }
     }
   ],
-  "note": "Amounts come from supplied entries. A spending change does not by itself prove a tariff change. OCR is not connected."
+  "note": "Amounts come from supplied entries. A spending change does not by itself prove a tariff change. Budget caps apply to current-period totals, and unlisted categories have no cap."
 }

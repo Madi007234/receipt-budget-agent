@@ -27,6 +27,12 @@
         "period": "current",
         "amount": 4200
       }
-    ]
+    ],
+    "budgets": {
+      "Electricity": 7000,
+      "Internet": 5500,
+      "Transport": 5000,
+      "Groceries": 10000
+    }
   }
 }
