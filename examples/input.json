@@ -1,0 +1,30 @@
+{
+  "threshold": 20,
+  "entries": [
+    {
+      "category": "Electricity",
+      "period": "prior",
+      "amount": 5900
+    },
+    {
+      "category": "Electricity",
+      "period": "current",
+      "amount": 7600
+    },
+    {
+      "category": "Internet",
+      "period": "prior",
+      "amount": 5500
+    },
+    {
+      "category": "Internet",
+      "period": "current",
+      "amount": 5500
+    },
+    {
+      "category": "Transport",
+      "period": "current",
+      "amount": 4200
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "headline": "Spending by category",
+  "metrics": {
+    "Current KZT": 17300,
+    "Alerts": 1
+  },
+  "findings": [
+    {
+      "title": "Electricity",
+      "detail": "7600 KZT · +28.81% vs prior",
+      "status": "review"
+    },
+    {
+      "title": "Internet",
+      "detail": "5500 KZT · +0% vs prior",
+      "status": "recorded"
+    },
+    {
+      "title": "Transport",
+      "detail": "4200 KZT · no comparable baseline",
+      "status": "recorded"
+    }
+  ],
+  "note": "Amounts come from supplied entries. A spending change does not by itself prove a tariff change. OCR is not connected."
+}
