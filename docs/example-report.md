@@ -11,7 +11,7 @@
 | Categories capped | 4 |
 | Over budget | 1 |
 
-## Findings
+## What to look at
 
 | Finding | Status | Detail |
 |:--|:--|:--|
